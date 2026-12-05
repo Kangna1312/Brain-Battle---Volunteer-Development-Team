@@ -77,7 +77,7 @@ You do not need to be an experienced professional to apply.
 
 Interested students can complete our application form:
 
-**Application Form:** [INSERT GOOGLE FORM LINK]
+**Application Form:** https://docs.google.com/forms/d/e/1FAIpQLScO6U_gAnlq9f71eid4KcJ6kzhm5FsEIingG7igFkv0unEcTg/viewform?usp=header
 
 Applications will be reviewed, and selected applicants will receive further instructions.
 
