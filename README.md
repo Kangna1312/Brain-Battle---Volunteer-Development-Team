@@ -12,6 +12,8 @@ We are building a student volunteer team to help improve the platform, strengthe
 
 **🌐 Project:** https://versed-brain-battle-pro.base44.app
 
+Live demo is temporarily unavailable. The project is currently under active development. Contributors are welcome!
+
 ---
 
 ## 🎯 Our Mission
