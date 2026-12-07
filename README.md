@@ -12,8 +12,11 @@ We are building a student volunteer team to help improve the platform, strengthe
 
 **🌐 Project:** https://versed-brain-battle-pro.base44.app
 
-Live demo is temporarily unavailable. The project is currently under active development. Contributors are welcome!
+**Live Demo Temporarily Unavailable**
 
+Brain Battle is currently under active development. The live demo will be made available after the next development and security updates.
+
+Interested contributors are welcome to join the project!
 ---
 
 ## 🎯 Our Mission
